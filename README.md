@@ -51,7 +51,7 @@ The frontend communicates with the backend using Axios over HTTP.
 
 ```bash
 git clone https://github.com/devonboyda/co-op-planner.git
-cd coop-planner
+cd co-op-planner
 ```
 
 ### 2. Set Up the Backend
